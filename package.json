@@ -10,12 +10,20 @@
   },
   "dependencies": {
     "@clerk/nextjs": "^6.32.0",
+    "css-select": "^6.0.0",
     "ingest": "^1.0.0",
+    "inngest": "^3.40.3",
     "mongoose": "^8.18.1",
     "next": "^15.5.3",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-hot-toast": "^2.5.1"
+  },
+  "overrides": {
+    "ingest": {
+      "css-select": "^6.0.0",
+      "nth-check": "^2.1.1"
+    }
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
